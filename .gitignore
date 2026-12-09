@@ -1,0 +1,6 @@
+# Python 실행 캐시
+__pycache__/
+*.py[cod]
+
+# 원클릭 실행 도우미가 생성하는 Tcl/Tk 복사본
+_runtime/
